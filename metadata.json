@@ -1,0 +1,10 @@
+{
+  "name": "Sisa Jadi Masakan",
+  "description": "Foto atau ketik bahan sisa di dapurmu, lalu dapatkan 3 resep masakan hemat dan praktis dari Gemini lengkap dengan langkah singkat dan bagikan ke WhatsApp.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
